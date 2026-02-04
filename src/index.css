@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #1f2b6c;
+  --secondary: #159eec;
+  --soft: #f2f6ff;
+  --button: #c6d8ff;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+.form-cell {
+  width: 100%;
+  padding: 1rem;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: white;
+  outline: none;
+}
+
+.form-cell::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.form-cell option {
+  color: black;
+}
+
+/* Fix date & time icon color */
+.form-cell::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+.logo-blue {
+  filter: hue-rotate(200deg);
+}
